@@ -5,7 +5,9 @@ entirely in [Slime](https://github.com/robzilla1738/slime). Seen from above,
 the circuits spell **S L I M E**: Singapore at night, London, Istanbul at
 sunset, Monaco at noon and Edinburgh in autumn.
 
-![Istanbul at sunset](media/istanbul.jpg)
+[![Istanbul at sunset](media/istanbul.jpg)](media/formula-slime.mp4)
+
+*Click the picture for the 15-second film.*
 
 About 13,500 lines of Slime in 31 packages. No pictures, no 3D models, no sound
 files and no font files: the game builds its cities, cars, letters, textures,

@@ -14,8 +14,10 @@ engine notes and music from code. It ships as one HTML file of 0.9 MB
 
 ## Play
 
-Download [`play/index.html`](play/index.html) and open it in a browser with
-WebGPU (Chrome, Edge, Safari 26, Firefox 141 and newer). It works from the
+**[formula-slime.vercel.app](https://formula-slime.vercel.app)**
+
+It needs a browser with WebGPU: Chrome, Edge, Safari 26, Firefox 141 and newer.
+You can also download [`play/index.html`](play/index.html) and open it from the
 disk, without a server.
 
 | | Keyboard | Gamepad |

@@ -1,9 +1,9 @@
 # Formula Slime
 
-**Slime Grand Prix**: a single-seater racing game in five cities, written
-entirely in [Slime](https://github.com/robzilla1738/slime). Seen from above,
-the circuits spell **S L I M E**: Singapore at night, London, Istanbul at
-sunset, Monaco at noon and Edinburgh in autumn.
+A single-seater racing game in five cities, written entirely in
+[Slime](https://github.com/robzilla1738/slime). Seen from above, the circuits
+spell **S L I M E**: Singapore at night, London, Istanbul at sunset, Monaco at
+noon and Edinburgh in autumn.
 
 [![Istanbul at sunset](media/istanbul.jpg)](media/formula-slime.mp4)
 

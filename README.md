@@ -7,10 +7,10 @@ sunset, Monaco at noon and Edinburgh in autumn.
 
 ![Istanbul at sunset](media/istanbul.jpg)
 
-About 13,000 lines of Slime in 31 packages. No pictures, no 3D models, no sound
+About 13,500 lines of Slime in 31 packages. No pictures, no 3D models, no sound
 files and no font files: the game builds its cities, cars, letters, textures,
 engine notes and music from code. It ships as one HTML file of 0.9 MB
-(290 kB compressed).
+(300 kB compressed).
 
 ## Play
 
@@ -31,9 +31,11 @@ disk, without a server.
 | Back to the track | R | |
 | Driving line, pause, fullscreen | L, Escape, F | Start |
 
-Phones and tablets get a slider for steering and pedals on the right. Steering
-help, braking help, traction control and the rest sit in Settings; turn them
-off one at a time to feel the car underneath.
+Phones and tablets get a slider for steering and pedals on the right.
+
+Settings has three levels of help. **Full**: the car follows the road and you
+decide where on it and how fast. **Some**: you steer, and the car stops you from
+asking more than the tyres can give. **Off**: just you and the car.
 
 | | |
 |---|---|
@@ -75,7 +77,9 @@ Then open `dist/slime_gp.html`.
 - **Cities** (`track`, `land`, `town`, `marks`, `trackside`, `yard`): streets,
   water and hills around each letter, with landmarks modelled in code.
 - **Sound** (`synth`, `ear`): engines, tyres, wind, rain, crowd and music are
-  synthesised sample by sample in an audio worklet running the same module.
+  synthesised sample by sample in an audio worklet running the same module. No
+  two bangs of an engine are alike, the turbo sighs when you lift, and walls,
+  streets and bridges send the sound back.
 - **Modes**: a race, a season of five, and time trials against your own ghost.
 
 ## How it is put together

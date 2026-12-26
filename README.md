@@ -12,7 +12,7 @@ sunset, Monaco at noon and Edinburgh in autumn.
 About 13,500 lines of Slime in 31 packages. No pictures, no 3D models, no sound
 files and no font files: the game builds its cities, cars, letters, textures,
 engine notes and music from code. It ships as one HTML file of 0.9 MB
-(300 kB compressed).
+(about 300 kB to download, compressed).
 
 ## Play
 
@@ -104,7 +104,8 @@ done
 ```
 
 They check among other things that the outlines read S, L, I, M, E, that a
-driver laps every circuit without touching a wall, that braking and
+driver laps every circuit without touching a wall, that two keys are enough to
+do the same with steering help, that braking and
 acceleration stay within what such cars do, that twenty drivers finish a race,
 and that no combination of sounds overloads the speaker.
 
